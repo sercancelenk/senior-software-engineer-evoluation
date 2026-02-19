@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.seniorbootcamp</groupId>
+        <artifactId>senior-developer-bootcamp</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+    <artifactId>23-statistics-basics</artifactId>
+    <name>Module 23 - Statistics Basics</name>
+    <description>
+        Yazılım mühendisleri için temel istatistik bilgisi.
+        - Descriptive statistics (mean, median, mode, std dev)
+        - Probability basics
+        - Distributions (Normal, Poisson)
+        - Percentiles (p50, p95, p99 - SLA/SLO)
+        - Hypothesis testing basics
+        - A/B testing fundamentals
+        - Correlation vs Causation
+        - Bayesian thinking
+    </description>
+
+    <dependencies>
+        <!-- Apache Commons Math for statistics -->
+        <dependency>
+            <groupId>org.apache.commons</groupId>
+            <artifactId>commons-math3</artifactId>
+            <version>3.6.1</version>
+        </dependency>
+    </dependencies>
+</project>
